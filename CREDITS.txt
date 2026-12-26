@@ -1,0 +1,8 @@
+Orbis country catalog, original Academy and Creator foundations: supplied Orbis Atlas Edition and Orbis 4.1 archives. Consolidated code and local illustrative biome texture created for this project.
+
+Geographic vectors:
+Natural Earth public-domain data, 1:10m cultural vectors v4.1.0, as processed in the QGIS world_map.gpkg distributed with QGIS. See https://www.naturalearthdata.com/ and https://qgis.org/.
+The source QGIS dataset simplifies admin-0 and admin-1 boundaries, and restores Crimea and Sevastopol to Ukraine in the source administrative geometry. Further simplified and converted to SVG paths. Not a statement of legal status.
+Country profiles and capital coordinates are illustrative/historical educational baselines and manually rounded map coordinates, not live verified country records.
+
+Flag PNG images rendered from Noto Color Emoji, copyright Google Inc. and contributors; https://github.com/googlefonts/noto-emoji. See NOTO-LICENSE.txt for supplied attribution and license terms.
