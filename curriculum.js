@@ -28,3 +28,297 @@ const additional={
  Culture:[['Languages and societies','What is a diaspora?|People dispersed from an ancestral homeland|A form of taxation|A climate zone|A mountain range|Diasporas can maintain cultural links across borders.','What is an archaeological artifact?|Object made or modified by people in the past|A modern weather report|A natural cloud|A current election|Artifacts offer evidence of past societies.','What is multilingualism?|Use of multiple languages|A single currency|A form of government|A type of climate|Multilingual communities use more than one language.','What is cultural diffusion?|Spread of ideas and practices between societies|A change in rainfall|A new budget|An increase in land area|Trade, migration and communication spread cultural practices.','What is an oral tradition?|Knowledge passed through spoken communication|A written tax code|A printed map|A population census|Oral traditions transmit stories, knowledge and memory.']]
 };
 for(const [s,cs] of Object.entries(additional))for(const [n,...qs] of cs)course(s,n,qs.map(q=>q.split('|')));
+
+// Expanded Academy: retain each existing lesson index and original question order
+// for prior saves; append original, explanatory assessment questions.
+const academyExpansion = {
+'Ancient civilizations': `
+Why did early cities often develop near rivers?|Reliable water and fertile soil|Guaranteed protection from invasion|Permanent cool temperatures|No need for organized labor|Rivers supplied drinking water, transport and agricultural resources.
+What did an agricultural surplus allow some people to do?|Specialize in non-farming occupations|Stop exchanging goods|Eliminate all social differences|Live without food supplies|Extra food supported artisans, administrators and other specialists.
+What was the main purpose of the Code of Hammurabi?|Record laws and penalties|Map the Roman road system|Create a calendar|Describe a religious pilgrimage|Written law helped formalize rules in ancient Babylon.
+What distinguishes a city-state from an empire?|A city-state governs a city and its surroundings|It must govern several continents|It has no political institutions|It always has a democratic government|City-states are independent political communities centered on cities.
+Which innovation helped the Phoenicians exchange information?|An alphabetic writing system|The movable-type printing press|The steam engine|The electric telegraph|Phoenician alphabetic writing influenced later writing systems.
+What linked ancient Indian Ocean coastal communities?|Maritime trade|A common emperor|A single language|A shared currency in every port|Sea routes connected merchants and societies across the ocean.
+What was a major purpose of ancient Roman aqueducts?|Deliver water to settlements|Transport armies across oceans|Store written documents|Improve voting access|Aqueducts carried water for urban use.
+Which ancient civilization developed extensive road networks in the Andes?|Inca|Sumerians|Phoenicians|Ancient Egyptians|The Inca road network connected communities across mountainous terrain.
+Why is archaeology useful when written records are scarce?|Material remains provide evidence of daily life|It can recreate every spoken conversation|It replaces the need for evidence|Artifacts reveal exact motives automatically|Objects and structures can help explain how people lived.
+What is a common characteristic of early agricultural states?|Organized administration of resources|Universal literacy|Industrial mechanization|Modern banking systems|Administration helped organize taxation, labor and food distribution.
+What does the term polytheism describe?|Belief in multiple deities|Belief in one deity|Absence of all religious beliefs|Rule by elected officials|Many ancient religious traditions were polytheistic.
+How did long-distance trade affect ancient cultures?|It spread technologies, beliefs and goods|It eliminated cultural variation|It prevented contact between cities|It established one universal language|Trade created opportunities for exchange beyond material goods.
+`,
+'Modern history': `
+What distinguishes industrialization from subsistence farming?|Greater reliance on mechanized production|A return to hand tools alone|Elimination of cities|Absence of markets|Industrialization transformed production through machinery and factories.
+What was an important consequence of the Industrial Revolution?|Growth of urban populations|Disappearance of wage labor|Universal political equality|An end to international trade|New manufacturing jobs encouraged rural-to-urban migration.
+What was the central political principle of the American Declaration of Independence?|Government derives authority from the people|Kings possess unlimited sovereignty|States cannot change rulers|Trade determines citizenship|The declaration emphasized rights and government by consent.
+What did the Enlightenment emphasize in political thought?|Reason, rights and limits on authority|Hereditary authority as the sole source of legitimacy|Universal abolition of research|Isolation from scientific inquiry|Thinkers questioned traditional authority and investigated political rights.
+What was the purpose of the League of Nations?|Encourage international cooperation after World War I|Establish a world currency|Govern global trade as a customs union|Administer all national elections|The League was intended to help prevent future conflicts.
+What did the term Cold War describe?|Political and ideological rivalry between major blocs|A global period without international tension|A single international trade organization|A climate event during the nineteenth century|The rivalry shaped diplomacy, institutions and economics after World War II.
+Which event symbolized the division of Europe during the Cold War ending?|The fall of the Berlin Wall|The opening of the Suez Canal|The French Revolution|The invention of the printing press|The wall fell in 1989 and became a symbol of political change.
+What was a central goal of the civil rights movement in the United States?|Equal rights and an end to racial discrimination|A return to colonial government|Elimination of public schooling|Creation of a European customs union|Activists sought equal treatment and legal protections.
+What did the spread of mass public education encourage?|Broader literacy and access to knowledge|A reduction in access to writing|The universal abolition of government schools|An end to all economic inequality|Education expanded opportunities but did not automatically eliminate inequality.
+What is the difference between a colony and an independent state?|An independent state exercises its own sovereignty|A colony must have a larger population|Independent states must be islands|Colonies cannot have cities|Political independence concerns who holds governing authority.
+Why did industrial economies require new transportation infrastructure?|To move raw materials and finished goods|To eliminate all trade costs|To replace public institutions|To end urban migration|Railways, ports and roads supported larger markets.
+What was one major effect of the internet on modern societies?|Faster communication and information sharing|An end to political disagreement|Universal equal access to technology|The disappearance of printed books|Digital networks changed communication while access remained uneven.
+What was the purpose of the Universal Declaration of Human Rights?|Express common standards of fundamental rights|Set worldwide income tax rates|Establish a global military force|Replace every national constitution|The declaration articulates rights and freedoms for people.
+What is a historical turning point?|An event associated with significant lasting change|Any event with a known date|A repeated seasonal pattern|A personal preference about the past|Turning points alter political, social or economic trajectories.
+`,
+'Political and economic change': `
+Which policy is an example of economic protectionism?|A tariff on imported goods|Removing customs duties|Allowing unrestricted imports|A mutual reduction in trade barriers|Protectionism uses barriers to shield domestic industries.
+What is nationalism in a historical context?|Identification with a nation and its political interests|Exclusive belief in free trade|A system of royal inheritance|A method for measuring prices|Nationalism has influenced movements for unity and independence.
+What distinguishes immigration from emigration?|Immigration describes entering a country|Immigration describes leaving a country|Both refer only to temporary holidays|Neither involves movement between places|The two terms describe movement from different perspectives.
+Why did many cities grow around ports?|Access to trade and transport networks|Ports always had larger agricultural areas|Ports were free from taxation|Sea access prevented population growth|Ports linked production, commerce and distant markets.
+What is a labor union?|An organization representing workers' interests|An association of central banks|A customs agreement between states|A network of independent judges|Unions collectively represent workers in workplace negotiations.
+What does urbanization measure?|The increasing share of people living in urban areas|The growth of agricultural land|The value of imports|The number of political parties|Urbanization often accompanies industrial and economic change.
+What can a historian infer from a rise in factory employment?|Production methods may be changing|Everyone has become wealthy|Political freedom must have increased|All rural work has ended|Employment patterns suggest economic transformation but do not prove unrelated claims.
+What does a historical trade route connect?|Places linked by regular exchange|Only places sharing one government|Countries with identical languages|Every city in a single continent|Routes develop through commerce and travel across regions.
+Which source is most useful for examining past population change?|Historical census records|A modern weather chart|An unrelated novel|A current exchange-rate table|Censuses record population characteristics at particular times.
+What is a reform movement?|An organized effort to change institutions or policies|The replacement of every existing institution at once|A system of hereditary succession|A method of calculating GDP|Reforms seek changes within social or political systems.
+Why compare accounts written by different groups?|They may reveal differing perspectives and biases|Only the longest account is reliable|Different accounts always invalidate evidence|Agreement proves every claim|Comparing sources helps evaluate context and reliability.
+What was one long-term effect of transoceanic exchanges?|Crops, people and ideas moved between continents|Every society adopted identical institutions|Regional cultures stopped changing|All countries gained equal wealth|Exchange transformed diets, economies and societies unequally.
+`,
+'Economic foundations': `
+A country's nominal GDP rises by 6% while prices rise by about 6%. What probably happened to real GDP?|It changed little|It increased by 12%|It doubled|It necessarily fell by 6%|Real GDP adjusts production value for price changes.
+If production increases while demand stays unchanged, what normally happens to the market price?|It tends to fall|It must double|It is unaffected in every case|It necessarily rises|Greater supply tends to lower equilibrium price.
+Which is an example of a variable cost?|Materials needed for each additional product|Monthly rent on a factory|A prepaid annual license|A fixed insurance premium|Variable costs change as output changes.
+If unemployment rises during an economic slowdown, which component is likely affected?|Cyclical unemployment|Seasonal timekeeping|Geographic area|The exchange-rate unit|Cyclical unemployment is associated with changes in overall economic activity.
+What is a progressive tax?|A tax whose effective rate rises with income|A fixed payment independent of income|A tax charged only on imports|A tax rate that always declines with income|Progressive taxation collects a larger share from higher-income earners.
+Why might a government build public infrastructure?|It can support services and productive activity|It always creates an immediate surplus|It eliminates the need for taxes|It guarantees zero inflation|Infrastructure can support long-term economic capacity.
+What is a central bank's typical role?|Manage monetary policy and financial stability|Approve every household purchase|Write the country's constitution|Set all private wages|Central banks influence money, credit and inflation through monetary policy.
+What is a recession?|A significant broad decline in economic activity|A period of rising output in every industry|A change in the capital city|A decline in one product's price alone|Recessions involve a sustained weakening of economic activity.
+A household saves more and spends less. Which immediate GDP component tends to decrease?|Consumption|Government purchases|Exports|Imports only|Household spending is part of consumption expenditure.
+What is a market equilibrium?|Quantity demanded equals quantity supplied|All firms earn identical profits|All prices are fixed by government|Every customer buys the same amount|Equilibrium is the point where intended purchases and sales match.
+What happens to purchasing power if income stays constant and prices rise?|It falls|It rises|It doubles|It cannot change|The same income purchases fewer goods and services.
+What is a negative externality?|A cost imposed on people outside a transaction|A discount negotiated by a buyer|A firm's internal wage payment|An increase in the value of savings|Pollution is a common example of an external cost.
+`,
+'Trade and development': `
+Why can two countries benefit from trade even if one is more productive in every product?|Different opportunity costs allow specialization|Only countries with identical productivity can trade|Trade requires the same population|Production must always be equal|Comparative advantage concerns relative opportunity costs, not absolute output.
+If exports exceed imports, what does a country have?|A trade surplus|A trade deficit|A budget deficit|A balanced government budget|A trade surplus describes the difference between exports and imports.
+What can a depreciating domestic currency do to imported goods?|Make them more expensive in domestic currency|Always make them free|Remove all tariffs|Eliminate exchange-rate differences|A weaker currency buys less foreign currency, other things equal.
+Why can reliance on a single export be risky?|Its price may fall or demand may weaken|Diversification becomes impossible|Exports always make the currency worthless|A single export guarantees stability|A concentrated economy is exposed to shocks in that sector.
+What does human capital include?|Education, skills and health|Only government buildings|The supply of banknotes|Only natural resources|Investing in people can improve productivity and opportunity.
+Which is an example of foreign direct investment?|Building and operating a factory in another country|Buying a foreign-made shirt|Paying a tourist visa fee|Sending a personal letter overseas|Direct investment involves a lasting business interest abroad.
+Why might a lower-income country improve access to electricity?|Reliable power supports businesses and public services|It guarantees equal incomes|It removes all environmental costs|It makes education unnecessary|Energy infrastructure supports economic activity and quality of life.
+What is a supply chain?|The linked stages of producing and delivering a product|A list of government officials|A national population census|A country's exchange rate|Supply chains link inputs, production, distribution and consumers.
+What does GDP per capita measure?|Average economic output per person|Median household wealth|The exact income of every citizen|Only government revenue|GDP per capita divides total output by population.
+Why can GDP per capita fail to capture inequality?|It is an average, not a distribution|It excludes population from the calculation|It measures only exports|It is always adjusted for inequality|The same average can arise from very different income distributions.
+What is the purpose of a free trade agreement?|Reduce agreed barriers between participating economies|Eliminate all domestic laws|Set identical wages in every country|Require a common national language|Agreements can lower tariffs or simplify trade rules.
+What tradeoff may result from rapid industrial development?|Higher production alongside environmental pressures|No change in resource use|Guaranteed elimination of poverty|A permanent decline in productivity|Industrial growth may increase output and resource consumption.
+`,
+'Institutions': `
+What is the purpose of separation of powers?|Distribute governmental authority among branches|Ensure one office controls all laws|Prevent local services from operating|Remove all constitutional limits|Dividing authority can reduce concentration of power.
+Which is an example of checks and balances?|A court reviews a law for constitutional compliance|A legislature controls every private decision|Elections are permanently canceled|A mayor sets the global exchange rate|Independent review constrains governmental power.
+What distinguishes a parliamentary system from a presidential system?|The executive normally depends on legislative confidence|Only presidential systems hold elections|Parliamentary systems have no courts|Parliaments cannot pass budgets|Parliamentary governments generally depend on legislative support.
+What is the rule of law?|Public power is constrained by legal rules|Leaders may ignore all laws|Only citizens must obey legislation|Laws are secret by definition|The rule of law requires legal constraints and accountability.
+What is a bicameral legislature?|A legislature with two chambers|A court with two judges|A government with two citizens|A single political party|A bicameral system contains two legislative houses.
+What is the function of an independent judiciary?|Interpret and apply laws without improper interference|Write every government budget|Direct all political campaigns|Set consumer prices|Judicial independence supports fair legal decision-making.
+What is an electoral district?|A geographic or designated area represented in elections|A court's administrative office|An international customs zone|A regional currency|Districts determine constituencies for representatives.
+What is proportional representation designed to do?|Allocate seats broadly in proportion to votes|Give every district the same candidate|Ensure the largest party wins every seat|Eliminate all minority parties|Proportional systems seek a relationship between votes and seats.
+What is a constitutional amendment?|A formal change to constitutional rules|An ordinary campaign speech|A tax receipt|A routine government purchase|Amendments modify foundational law through specified procedures.
+What is an essential feature of democratic accountability?|Officials can be challenged through lawful public processes|Officials cannot be criticized|Only one viewpoint may be expressed|Public decisions are never reviewed|Accountability permits evaluation and peaceful political change.
+What is a unitary state?|A state where central authority ultimately controls subnational powers|A state containing no local governments|A federation of fully sovereign states|A state ruled only by judges|Unitary systems may delegate power but retain central constitutional authority.
+Why do governments publish laws and regulations?|People need to know the rules that apply to them|Publication prevents every violation|Laws must remain secret to be valid|Transparency removes all enforcement needs|Accessible law helps people understand obligations and rights.
+`,
+'Public institutions': `
+A city must choose between building a library and fixing a bridge. What is this an example of?|Allocating scarce public resources|Monetary policy|International arbitration|An automatic election result|Public budgets require choices among competing priorities.
+Why do public agencies use independent audits?|Check whether resources were used properly|Guarantee every policy succeeds|Set private commodity prices|Eliminate representative institutions|Audits support accountability and responsible spending.
+What is a conflict of interest?|A personal interest could interfere with public duties|Officials disagree about a policy openly|A citizen votes in an election|A public agency publishes a report|Conflicting interests can undermine impartial decision-making.
+What is public procurement?|Government purchasing of goods and services|Central bank issuance of currency|The appointment of every judge|A national population survey|Procurement rules govern how public contracts are awarded.
+What is a public consultation?|Seeking input from affected people on a proposal|A court's final ruling|A secret agreement between officials|A rise in interest rates|Consultation helps decision-makers understand public concerns.
+Why might governments use a census?|Estimate population and plan public services|Measure only stock prices|Select judges automatically|Set a universal wage rate|Population data can inform budgets, representation and infrastructure.
+Which policy goal is best measured by school completion rates?|Educational outcomes|International exchange rates|Ocean temperature|Agricultural acreage|Completion rates provide evidence about educational participation and results.
+What is a watchdog institution?|An organization that monitors government conduct|A ministry that sets every consumer price|A private sports club|A treaty granting citizenship|Oversight institutions can investigate, report or scrutinize public action.
+What is a regulatory agency?|A public body administering rules in a particular area|An organization that abolishes civil law|A private household|A national election district|Regulators apply rules and standards in specific domains.
+What is policy implementation?|Putting an adopted decision into practice|Debating a proposal without acting|Counting population only|Exchanging foreign currency|Implementation is the process of carrying out public policy.
+Why might infrastructure projects need environmental review?|To identify potential environmental effects|To guarantee project costs disappear|To avoid collecting any evidence|To replace elected officials|Review can inform decisions and identify ways to reduce adverse effects.
+What is fiscal transparency?|Making government financial information accessible|Keeping budgets permanently confidential|Replacing taxes with election results|Giving all public funds to one agency|Transparent finances allow public scrutiny of revenue and spending.
+`,
+'Foundations': `
+Who are the primary parties to most traditional international treaties?|States and eligible international organizations|Only private individuals|Only domestic courts|Only local businesses|International law recognizes states and certain organizations as treaty parties.
+What does jurisdiction describe?|The legal authority to decide or regulate a matter|The physical size of a country|The amount of state debt|The diplomatic language of a treaty|Jurisdiction concerns the scope of legal authority.
+What is the principle of pacta sunt servanda?|Agreements in force must be performed in good faith|States may ignore all treaties|Every agreement automatically binds all states|Only verbal promises are valid|Good-faith treaty performance is a foundational rule.
+What distinguishes international law from a single domestic legal system?|It operates among states and other international actors|It always has a single global legislature|It applies only to criminal trials|It never uses written agreements|International law is decentralized and includes treaties, custom and institutions.
+What is a state's territorial jurisdiction?|Authority generally exercised within its territory|Unlimited legal power over all countries|Automatic ownership of all oceans|The number of judges it appoints|Territorial jurisdiction reflects a state's authority within its borders.
+What is the purpose of diplomatic recognition?|Acknowledge a state or government in international relations|Set an international tax rate|Determine a country's rainfall|Transfer all sovereignty to another state|Recognition concerns the status of actors in international relations.
+What is a reservation to a treaty?|A statement seeking to exclude or modify specified treaty effects|A mandatory increase in trade duties|An automatic cancellation of every treaty|A court's national budget|Reservations may qualify acceptance when permitted by treaty law.
+What is accession to a treaty?|Joining a treaty through a recognized process|Unilaterally changing another state's borders|A domestic tax appeal|A diplomatic greeting|Accession is one way a state becomes a party.
+Which institution is the principal judicial organ of the United Nations?|International Court of Justice|International Monetary Fund|World Trade Organization|European Parliament|The ICJ is the UN's principal judicial organ.
+What is the main purpose of international human rights law?|Protect fundamental human rights|Fix currency exchange rates|Choose state capitals|Set uniform agricultural prices|Human rights norms establish standards for treatment of people.
+What is the difference between a treaty and a nonbinding declaration?|A treaty creates legal obligations for its parties|Declarations always override treaties|Treaties never require consent|All declarations are legally identical to treaties|Legal effect depends on the instrument and the parties' intentions.
+What is an international organization?|An institution established by international agreement or other recognized framework|Every company with overseas customers|A domestic city council|A private social club|International organizations provide structures for cooperation among members.
+`,
+'Cooperation and disputes': `
+What is negotiation in diplomacy?|Parties communicate directly to seek agreement|A judge automatically imposes a verdict|A census measures population|A bank fixes exchange rates|Negotiation allows parties to discuss interests and proposals.
+How does mediation differ from arbitration?|A mediator assists agreement; an arbitrator decides a dispute|A mediator always imposes the judgment|Arbitration cannot involve an agreed procedure|They are identical in all respects|Mediation supports settlement, while arbitration provides a decision.
+What is bilateral cooperation?|Cooperation between two parties or states|Cooperation among every country|A unilateral domestic action|A court decision with no parties|Bilateral agreements involve two sides.
+Why might states create international monitoring mechanisms?|To assess compliance and share information|To eliminate all treaty obligations|To remove all national institutions|To set every country's wages|Monitoring can support transparency and implementation.
+What is a ceasefire in general international discourse?|An agreed or declared cessation of fighting|A free trade treaty|A permanent currency arrangement|An agreement on migration alone|Ceasefires aim to halt hostilities and may support negotiation.
+What does diplomatic dialogue aim to achieve?|Communication and management of disagreements|An automatic transfer of territory|Universal identical domestic laws|The elimination of international institutions|Dialogue can help clarify positions and reduce misunderstandings.
+What is the role of a treaty depositary?|Receive and maintain formal treaty documents and notifications|Set domestic tax rates|Replace all national courts|Create military alliances automatically|Depositaries handle treaty documentation and related notices.
+What does consensus usually mean in international decision-making?|Agreement without a formal objection blocking adoption|A majority vote in every case|A unilateral declaration by one member|A requirement that every member leave the room|Consensus is an agreement-oriented decision process.
+Why might states cooperate on shared rivers?|Water use upstream can affect downstream communities|Rivers always follow political boundaries|Water use has no cross-border effects|Only coastal states can share water|Shared water systems create common interests.
+What is an international organization's mandate?|Its assigned responsibilities and authority|Its members' total land area|A universal financial penalty|Its headquarters' street name|A mandate defines the tasks an institution is authorized to perform.
+What distinguishes peaceful settlement of disputes from unilateral pressure?|It seeks resolution through agreed nonviolent processes|It makes disagreements impossible|It eliminates all national sovereignty|It requires every state to have identical policies|Peaceful settlement can include negotiation, mediation and adjudication.
+What do international development partnerships seek to support?|Cooperation on development objectives|Automatic removal of all national governments|A universal currency in every state|An end to all cross-border trade|Development partnerships coordinate resources, knowledge and public goals.
+`,
+'Ethics and reasoning': `
+If all mammals breathe air and dolphins are mammals, what follows logically?|Dolphins breathe air|All air-breathing animals are dolphins|All mammals are dolphins|Dolphins have no other traits|The conclusion follows from the two premises.
+What distinguishes validity from soundness?|A sound argument is valid and has true premises|A valid argument must have true premises|Soundness depends only on popularity|Validity means a conclusion is emotionally persuasive|Soundness adds factual truth to valid logical structure.
+What is a necessary condition?|Something that must be present for an outcome|Something that guarantees the outcome by itself|An unrelated event|A preference held by a majority|A necessary condition must hold, but need not be sufficient.
+What is inductive reasoning?|Drawing a general conclusion from evidence|Proving every claim with certainty|Rejecting observations by definition|Restating a premise without reasoning|Induction supports probable generalizations from evidence.
+What is an ad hominem fallacy?|Attacking a person instead of their argument|Checking an argument's evidence|Using a relevant example|Offering an alternative explanation|Personal attacks do not establish whether a claim is true.
+What is a false dilemma?|Presenting two options as the only possibilities when more exist|Considering multiple possible alternatives|Comparing two genuinely exhaustive choices|Rejecting a contradictory claim|False dilemmas exclude relevant possibilities.
+What does deontological ethics emphasize?|Duties, principles and obligations|Only financial outcomes|Only personal popularity|The geographical origin of a belief|Deontological approaches evaluate actions through duties and rules.
+What is an ethical thought experiment?|An imagined scenario used to examine moral principles|A scientific measurement of population|A proof that all beliefs are true|A legal contract|Thought experiments isolate features of ethical problems for analysis.
+What is the difference between a description and a normative claim?|A normative claim concerns what ought to be|A description always expresses moral approval|Both necessarily assert duties|Normative claims never involve reasoning|Descriptive claims say what is; normative claims say what should be.
+What is confirmation bias?|Favoring evidence that supports existing beliefs|Giving equal attention to all relevant evidence|Changing beliefs when evidence changes|Using a valid deduction|Confirmation bias can lead people to overlook contrary evidence.
+What does intellectual humility involve?|Recognizing limits of one's knowledge|Assuming every personal belief is certain|Refusing to consider evidence|Accepting every claim without question|Intellectual humility allows revision when reasons warrant it.
+Why distinguish correlation from causation?|Association alone does not establish a causal relationship|Correlation proves direct causation|Causation never produces an association|Correlation is always accidental|Alternative explanations and confounding factors matter.
+`,
+'Political and moral thinking': `
+What is political legitimacy?|A justified right to exercise governing authority|The amount of territory a state controls|A country's national currency|The number of elected officials alone|Legitimacy concerns why authority is justified.
+What is civil disobedience in political philosophy?|A conscientious public breach of law to protest perceived injustice|Any disagreement expressed in private|A routine government election|A refusal to consider evidence|Political philosophers examine its justification, limits and consequences.
+What ethical issue arises when allocating a scarce public resource?|How to distribute benefits and burdens fairly|Whether geography determines every outcome|How to guarantee identical preferences|Whether all resources can be unlimited|Scarcity requires evaluating competing claims and priorities.
+What is a common concern of rights-based theories?|Protecting individuals' fundamental claims and freedoms|Maximizing a government's income alone|Making all people hold identical views|Ensuring no person can disagree|Rights theories emphasize protections and obligations.
+What is moral pluralism?|Recognition of multiple potentially important moral values|The claim that no moral value ever matters|A single rule settling every disagreement|The rejection of all reasoning|Pluralism recognizes that different values can conflict.
+What is a principle of procedural fairness?|Decisions follow impartial and consistent procedures|Outcomes must always be identical|Officials need not disclose procedures|Personal favoritism determines decisions|Fair procedures support impartial treatment and legitimacy.
+What is a common meaning of negative liberty?|Freedom from interference|Access to unlimited resources|The power to force everyone to agree|The absence of any social relationship|Negative liberty emphasizes restrictions on interference.
+What is a common meaning of positive liberty?|The ability or capacity to act on one's purposes|Freedom from all possible consequences|Government income from taxes|The right to ignore all obligations|Positive liberty emphasizes agency and capacity.
+What does impartial moral reasoning try to avoid?|Giving unequal weight merely because someone belongs to a favored group|Considering the needs of others|Evaluating relevant circumstances|Looking at evidence|Impartial reasoning considers relevant interests without arbitrary favoritism.
+Why might freedom and security create a policy tradeoff?|A measure intended to increase safety may restrict freedoms|They are always identical goals|Security policies never affect rights|Freedom always eliminates risk|Ethical evaluation considers proportionality and competing values.
+What question does distributive justice ask about education?|How educational opportunities should be allocated fairly|Which language has the most letters|What the average exchange rate is|How rainfall changes each year|Education is one example of distributing social opportunities.
+What does a consistent principle require?|Apply comparable reasoning to relevantly similar cases|Change rules whenever a favored person benefits|Reject all distinctions between cases|Assume every circumstance is identical|Consistency helps avoid arbitrary judgments.
+`,
+'Earth and life': `
+Why do tectonic plates move?|Processes within Earth's mantle and gravity drive plate motion|Daily winds push continents apart|Ocean tides alone move all plates|The atmosphere is stationary|Plate motion is part of Earth's internal geological processes.
+What happens when warm, moist air rises and cools?|Water vapor can condense into clouds|It always becomes dry instantly|It turns directly into rock|It stops moving permanently|Cooling can bring air to saturation, allowing condensation.
+What is the greenhouse effect?|Certain gases absorb and re-emit outgoing infrared radiation|All sunlight is blocked by clouds|Earth stops releasing heat|Ocean currents create all atmospheric gases|Greenhouse gases influence Earth's energy balance.
+Why are ecosystems with diverse species often more resilient?|Different species may perform complementary ecological roles|Every species has identical needs|Diversity prevents all environmental changes|Predators are always absent|Diversity can help ecosystems respond to disturbance.
+What is a food web?|Interconnected feeding relationships|A single organism's lifespan|A map of mountains|A classification of rocks|Food webs describe how energy moves among organisms.
+What is natural selection?|Heritable traits affecting survival and reproduction change in frequency|Individuals intentionally change genes to suit needs|All species become identical over time|Evolution always produces perfect organisms|Selection changes populations across generations.
+What is an invasive species?|A nonnative species that causes ecological, economic or other harm|Every nonnative plant|A native species living in a forest|Any species that migrates seasonally|Not all introduced species are invasive; harm is a defining concern.
+Why are coastal climates often less extreme than inland climates?|Water heats and cools relatively slowly|Coasts receive no sunlight|Land stores more heat than water in every case|Oceans prevent weather systems|Water moderates nearby temperature fluctuations.
+What is the difference between weather and climate?|Climate describes long-term patterns; weather describes short-term conditions|Weather only occurs in winter|Climate describes daily temperature alone|They have identical timescales|Climate summarizes conditions and variability over longer periods.
+What causes a lunar eclipse?|Earth passes between the Sun and Moon|The Moon passes between Earth and the Sun|The Sun moves behind another planet|Clouds cover the lunar surface|The Moon enters Earth's shadow during a lunar eclipse.
+What is a keystone species?|A species with disproportionately large effects on its ecosystem|The largest species in every habitat|Any species found on a mountain|The species with the greatest population everywhere|Keystone species strongly influence ecosystem structure.
+How does evaporation move water through the water cycle?|Liquid water becomes water vapor|Water vapor becomes liquid droplets|Ice becomes solid rock|Rainwater enters only ocean currents|Evaporation transfers water from surfaces to the atmosphere.
+`,
+'Environment and resources': `
+Why can overpumping groundwater cause problems?|Withdrawal can exceed natural replenishment|Aquifers always replenish instantly|Groundwater cannot affect ecosystems|More pumping always raises water tables|Excess pumping can lower groundwater levels and affect wells.
+What distinguishes a renewable resource from a nonrenewable one?|Renewable resources can replenish on relevant human timescales|Renewable resources are always unlimited|Nonrenewable resources have no economic value|Renewable resources never require management|Renewability depends on replenishment relative to use.
+What is sustainable resource management?|Use resources while maintaining their availability and ecological functions|Consume resources as rapidly as possible|Ban every form of resource use|Ignore effects on future communities|Sustainability considers long-term ecological and human needs.
+What is deforestation?|Clearing or conversion of forest land|Planting native trees|Restoring damaged wetlands|Seasonal leaf loss alone|Deforestation changes habitat, carbon storage and land use.
+What can soil erosion reduce?|Fertile topsoil and agricultural productivity|The concentration of all atmospheric gases|Ocean salinity everywhere|The length of a day|Topsoil contains nutrients and supports plant growth.
+Why are connected wildlife habitats useful?|They can allow movement and genetic exchange|They prevent all disease|They eliminate every predator|They ensure all species live in identical conditions|Habitat connectivity helps populations move and reproduce.
+What is eutrophication?|Excess nutrient enrichment of water|A decline in every form of aquatic life regardless of cause|Formation of an underground aquifer|The conversion of a forest into desert by temperature alone|Excess nutrients can promote algal growth and reduce oxygen.
+What does an ecological footprint estimate?|Demand placed on biologically productive resources|A person's shoe size|Only the amount of rainfall|The age of a forest|Footprint measures relate resource consumption and ecosystem capacity.
+Why can urban trees reduce heat exposure?|They provide shade and cooling through water loss|They prevent sunlight from reaching Earth|They produce no water vapor|They remove all warm air|Shade and evapotranspiration can cool urban environments.
+What is a protected area intended to do?|Conserve natural or cultural values|Guarantee no human activity under any circumstances|Remove all native species|Replace every agricultural field|Protected areas have different management rules but conservation goals.
+What is a circular economy approach?|Reduce waste through reuse, repair and recycling|Discard products immediately after use|Import all resources instead of reusing them|Increase waste as an economic goal|Circular approaches seek longer product and material lifecycles.
+Why might a city invest in floodplain restoration?|Floodplains can store water and support habitats|They guarantee no floods anywhere|They make storms disappear|They prevent all river movement|Restoration can reduce some flood impacts and improve ecosystems.
+`,
+'World heritage': `
+What is the purpose of preserving historic sites?|Maintain cultural evidence and significance for future generations|Freeze every society in the past|Prevent people from studying history|Replace all living cultural practices|Historic conservation protects evidence of human history and meaning.
+Which is an example of intangible heritage?|Traditional storytelling passed through generations|A stone bridge only|A museum building only|A historic coin only|Living expressions and practices are intangible heritage.
+What does cultural heritage include?|Inherited places, objects, knowledge and practices|Only the most expensive artworks|Only modern technology|Only written government documents|Heritage includes both material and living cultural forms.
+What is a historical monument?|A structure or site valued for its historical significance|Any new residential building|A national currency|A geographical latitude|Monuments can preserve and communicate collective memory.
+Why can UNESCO World Heritage designation matter?|It recognizes sites of outstanding universal value|It transfers every site to UN ownership|It guarantees unlimited tourism revenue|It automatically changes national borders|The designation supports recognition and conservation, not ownership transfer.
+What is cultural landscape?|A place shaped by human interaction with the natural environment|Only untouched wilderness|Only a portrait painting|A map showing political parties|Cultural landscapes reflect relationships between people and land.
+Why do museums document an artifact's provenance?|To understand its origin and ownership history|To determine weather patterns|To change its original material|To calculate political representation|Provenance supports research and ethical stewardship.
+What is heritage conservation?|Care and protection of significant cultural or natural heritage|Replacement of all old buildings|The rejection of living traditions|The destruction of every fragile artifact|Conservation seeks to preserve significance and condition.
+What challenge can tourism create at heritage sites?|Crowding and pressure on fragile places|Automatic loss of all local culture|A complete end to preservation funding|Universal improvement without costs|Tourism can provide benefits but may need management.
+Why can oral histories complement written records?|They can preserve perspectives absent from formal archives|They are always more accurate than every document|They cannot be compared with other evidence|They remove the need for interpretation|Oral histories provide valuable testimony and context.
+What is a distinctive feature of Gothic architecture in medieval Europe?|Pointed arches and ribbed vaulting|Identical flat roofs on all buildings|Modern steel skyscrapers|Ancient Egyptian pyramidal tombs|Gothic architecture used structural forms that supported tall spaces.
+What was one important feature of Renaissance humanism?|Renewed interest in classical learning and human experience|Rejection of all ancient texts|Replacement of art with industrial machinery|A worldwide uniform language|Humanism encouraged study of classical works and human potential.
+`,
+'Languages and societies': `
+What is a language family?|Languages descended from a common ancestor|All languages within one political border|Languages using the same alphabet only|A list of official languages by population|Related languages share historical origins even when scripts differ.
+What is a dialect?|A regional or social variety of a language|A language without grammar|A written constitution|A type of currency|Dialects may differ in pronunciation, vocabulary and grammar.
+What is a loanword?|A word adopted from another language|A word with no pronunciation|A legal financial agreement only|A word used by every language|Loanwords reflect contact between languages.
+What is a bilingual society?|A society in which two languages are used|One in which every person must use exactly one language|A society without written communication|A society with two currencies|Bilingualism can exist at individual and community levels.
+What is cultural identity?|A person's or group's sense of belonging shaped by cultural experiences|A fixed trait determined solely by nationality|A national tax system|A uniform language imposed worldwide|Identity can be complex, overlapping and subject to change.
+What can migration contribute to societies?|Exchange of languages, skills and traditions|The elimination of all cultural differences|A guarantee of one shared worldview|A permanent end to social change|Migration can create new cultural connections and community changes.
+Why can a country's official language differ from the languages spoken at home?|Legal official status and everyday language use are different|Every state has exactly one language|Home languages can never be used publicly|All official languages have the same origin|Official designations do not describe every lived linguistic practice.
+What is cultural assimilation?|Adopting aspects of another cultural group, sometimes at the expense of distinct traits|Every form of voluntary bilingual communication|The preservation of all cultural differences unchanged|The creation of multiple currencies|Assimilation describes a process of cultural change, with varied circumstances.
+What is cultural pluralism?|Different cultural communities maintaining distinct traditions within a shared society|All traditions becoming identical|A rule prohibiting multiple languages|A method of determining GDP|Pluralism recognizes diversity within a common social framework.
+Why are endangered languages important to document where communities desire it?|They carry knowledge, histories and cultural expression|Their disappearance has no social consequences|Every language has identical meanings|Documentation replaces community use entirely|Language preservation can support cultural continuity.
+What is ethnography?|Study of cultural practices through observation and engagement|Measurement of ocean depth|Calculation of inflation|Mapping tectonic plates|Ethnography explores social and cultural life in context.
+What does cultural exchange require?|Contact through which people share practices, ideas or knowledge|A shared government in every case|An end to cultural difference|One worldwide language|Exchange can happen through travel, trade, migration and communication.
+`
+};
+for (const [subjectName, courses] of Object.entries(curriculum)) {
+  if(subjectName==='Geography')continue;
+  for (const c of courses) {
+    const additions=academyExpansion[c.name]?.trim().split('\n').filter(Boolean).map(row=>row.split('|'));
+    if(additions?.length)c.lessons[0].push(...additions);
+  }
+}
+
+// More demanding geography courses beyond country-name memorization.
+for (const [name, raw] of [
+['Physical geography', `
+What does latitude measure?|Angular distance north or south of the Equator|Distance east or west of the prime meridian|Height above sea level|Distance from a capital city|Latitude locates places relative to the Equator.
+What does longitude measure?|Angular distance east or west of the prime meridian|Distance above the Earth's surface|Distance north of the Equator|Depth below sea level|Longitude locates places east or west.
+Why do many deserts occur near 30 degrees north and south?|Descending dry air limits precipitation|The Sun never shines there|Ocean currents never move there|Mountains cover all land at those latitudes|Large-scale atmospheric circulation contributes to subtropical deserts.
+What is a rain shadow?|A drier area on the leeward side of a mountain range|A coastal flood during high tide|A cloudless region at the Equator|The shadow of the Moon on Earth|Air loses moisture as it rises over mountains.
+What is a delta?|Sediment deposits formed near a river's mouth|A deep valley on a mountain summit|A layer of permanent ice|A land bridge between islands|Deltas develop when river sediment accumulates near the mouth.
+What is a peninsula?|Land surrounded by water on most sides but connected to larger land|An island completely surrounded by water|A river drainage basin|A mountain with no surrounding valleys|Peninsulas project into bodies of water.
+What is an isthmus?|A narrow land connection between larger land areas|A narrow body of water connecting seas|A chain of small mountains|The deepest part of an ocean|Isthmuses connect landmasses.
+What is a strait?|A narrow waterway connecting larger bodies of water|A flat inland desert|A river's drainage basin|A mountain passage across land only|Straits are natural water passages.
+What is a continental divide?|A boundary separating drainage into different major basins|A border between every pair of countries|A flat coastal plain|The midpoint of the Equator|Water flows toward different drainage systems on opposite sides of a divide.
+What is a biome?|A broad ecological region with characteristic climate and life|A political region organized by law|A single organism's habitat only|A system of currency exchange|Biomes reflect climate and characteristic vegetation and fauna.
+What is a fjord?|A deep, narrow coastal inlet formed by glacial erosion|A dry plateau formed by wind|A coral island surrounding a lagoon|A shallow river delta|Glaciers carved fjord valleys later flooded by the sea.
+Why can mountainous regions have varied climates at short distances?|Elevation and slope exposure affect temperature and precipitation|All mountains have identical vegetation|High elevation always increases temperature|Mountain climate depends only on longitude|Altitude and terrain can create local climate differences.
+What is a monsoon?|A seasonal reversal of prevailing winds|A volcano that erupts annually|A permanent ocean current|A form of earthquake|Monsoon circulation often shifts seasonal rainfall.
+What is a continental shelf?|The shallow submerged edge of a continent|The deepest ocean trench|The highest mountain ridge|A flat desert beyond the coast|Continental shelves extend underwater from continental margins.
+Which process helps form river meanders?|Erosion and deposition along a river's bends|Volcanic eruption alone|The motion of Earth's core only|Atmospheric condensation|River flow erodes and deposits sediments, shifting channels over time.
+What is a map projection?|A way to represent a curved Earth on a flat surface|A measurement of rainfall|A country's official border agreement|A satellite's exact flight route|Every flat map projection introduces some distortion.
+Why does the Mercator projection exaggerate areas near the poles?|Scale increases with latitude|Earth is physically larger near the poles|Polar regions have greater longitude ranges|The Equator has no measurable width|Mercator preserves local angles but strongly distorts area at high latitudes.
+`],
+['Human geography', `
+What does population density measure?|People per unit of land area|The total number of cities|Average income per household|The number of national languages|Density expresses how concentrated people are spatially.
+A country has 20 million people and 100,000 square kilometers of land. What is its average density?|200 people per square kilometer|20 people per square kilometer|2,000 people per square kilometer|0.2 people per square kilometer|Divide population by land area: 20,000,000 / 100,000.
+What is a push factor in migration?|A condition encouraging people to leave a place|A benefit attracting people to a destination|A map projection|An increase in longitude|Examples include limited opportunities or environmental stress.
+What is a pull factor in migration?|An opportunity attracting people to a destination|A condition encouraging people to leave a place|A climatic boundary|A political map legend|Jobs, family or education may attract migrants.
+What is a metropolitan area?|A central urban area and closely connected surrounding communities|Every city inside a country|A region without settlements|Only the country's capital district|Metro areas often include economic and commuting connections.
+What is a landlocked country?|A country with no direct coastline on an open ocean or connected sea|A country containing no rivers|A country formed entirely by islands|A country without international borders|Landlocked countries depend on overland connections or air travel for access to ocean transport.
+What is a primate city?|A city's size or importance greatly exceeds other cities in its country|A city with a large zoo|Every national capital by definition|A settlement without regional influence|Primate cities dominate a national urban system.
+What is a demographic transition?|Changes in birth and death rates associated with social and economic development|A seasonal shift in ocean temperatures|A country's change in longitude|A temporary shift in exchange rates|The demographic transition describes broad patterns of population change.
+What does a population pyramid display?|Age and sex distribution of a population|Total GDP by economic sector|Elevations across a mountain range|The national budget|Population pyramids visualize age structure.
+Why do transport hubs often support regional economic growth?|They connect people, goods and markets|They eliminate all transportation costs|They guarantee identical incomes|They prevent competition between businesses|Connectivity can improve access to markets and services.
+What is an urban heat island?|An urban area warmer than surrounding less-developed areas|A tropical island without residents|A city located near a volcano|A snowy settlement near the poles|Buildings, surfaces and reduced vegetation can increase urban temperatures.
+What is suburbanization?|Growth of settlements outside central urban areas|Decline in all metropolitan populations|Expansion of agricultural production only|A shift in national borders|Suburban growth changes commuting and land-use patterns.
+How can a country's terrain influence settlement patterns?|People may concentrate where transport and agriculture are easier|All terrain supports equal population density|Mountains guarantee every settlement is isolated|Terrain never affects movement|Physical conditions interact with economic and historical factors.
+What is a global city?|A city with significant connections to international economic and cultural networks|Every city with a large population|Only cities located at the Equator|The oldest settlement in every country|Global cities connect activities across borders.
+Why might a remote coastal settlement grow around fishing?|Access to marine resources supports livelihoods|Coastal settlements are always agricultural|Every coast has identical fish populations|Fishing eliminates all trade dependencies|Local resources can shape economic specialization.
+What does regional inequality describe?|Differences in opportunities or living conditions between areas|Differences in longitude alone|A universal equal distribution of wealth|Only differences between ocean depths|Regional disparities may arise from infrastructure, history and investment.
+Why might a government use geographic information systems?|Analyze spatial patterns and plan public services|Set identical taxes in every country|Replace every form of public consultation|Guarantee all maps depict reality perfectly|GIS combines location-based data for analysis and planning.
+`]
+]){
+  const questions=raw.trim().split('\n').map(row=>row.split('|'));
+  curriculum.Geography.push({name,lessons:[questions]});
+}
+
+// Balanced Academy edition. Preserve legacy lesson arrays/indices for existing
+// saves and optional capital reference, but offer exactly 100 geography questions.
+const balancedGeography = curriculum.Geography;
+const oldGeography = [...balancedGeography];
+for(const c of oldGeography){c.referenceOnly=true;c.studyVisible=c.name.endsWith(' · Capitals')}
+// Sample geographically distributed questions in deterministic order.
+function evenlySpacedQuestions(list,count){
+  return Array.from({length:count},(_,i)=>list[Math.floor((i+.5)*list.length/count)]);
+}
+function sampleGeography(kind,perRegion){
+  return regions.flatMap(r=>{
+    const found=oldGeography.find(c=>c.name===r+' · '+kind);
+    return evenlySpacedQuestions(found.lessons.flat(),perRegion);
+  });
+}
+function compactGeography(name,questions,blockSize){
+  balancedGeography.push({name,compactGeography:true,lessons:Array.from({length:Math.ceil(questions.length/blockSize)},(_,i)=>questions.slice(i*blockSize,(i+1)*blockSize))});
+}
+compactGeography('World capitals',sampleGeography('Capitals',6),15);
+compactGeography('National flags',sampleGeography('Flags',4),10);
+compactGeography('Country outlines',sampleGeography('Map identification',4),10);
+compactGeography('Physical geography',oldGeography.find(c=>c.name==='Physical geography').lessons[0].slice(0,15),15);
+compactGeography('Human geography',oldGeography.find(c=>c.name==='Human geography').lessons[0].slice(0,15),15);
+for(const c of curriculum.History)c.assessmentLessons=[c.lessons[0].slice(0,12)];
