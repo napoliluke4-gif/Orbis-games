@@ -1,1 +1,41 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orbis — World Strategy</title><link rel="stylesheet" href="style.css"></head><body><header><button class="brand" onclick="go('Home')"><span>◈</span> ORBIS <small>WORLD STRATEGY</small></button><nav id="nav"></nav><div id="points"></div></header><main id="app"></main><div id="toast" role="status" aria-live="polite"></div><script src="countries.js"></script><script src="geodata.js"></script><script src="regions.js"></script><script src="cities.js"></script><script src="curriculum.js"></script><script src="creator.js"></script><script src="game.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Orbis — World Strategy & Geography Game</title>
+  <meta name="description" content="Learn the world. Shape the world. Explore real geography, study in the Academy, develop cities, govern nations and build diplomatic relationships in Orbis, a free educational strategy game.">
+  <meta name="theme-color" content="#062332">
+  <link rel="canonical" href="https://napoliluke4-gif.github.io/Orbis-games/">
+  <meta property="og:title" content="Orbis — World Strategy">
+  <meta property="og:description" content="Learn the world. Shape the world. A free educational geography and nation management game.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://napoliluke4-gif.github.io/Orbis-games/">
+  <meta property="og:image" content="https://napoliluke4-gif.github.io/Orbis-games/orbis-icon.png">
+  <link rel="icon" type="image/png" href="orbis-icon.png">
+  <link rel="apple-touch-icon" href="orbis-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root{--nav:#062332;--accent:#d5a84d;--green:#087e64}
+    header .brand{display:inline-flex;align-items:center;gap:10px;letter-spacing:0;flex-shrink:0;border-radius:9px;padding:4px 7px 4px 4px;line-height:1;text-align:left}
+    header .brand:hover:not(:disabled){background:#103b4a;border-color:transparent}
+    header .brand .brand-icon{width:47px;height:47px;display:block;object-fit:contain;border-radius:8px}
+    header .brand .brand-wordmark{font-size:25px;font-weight:850;letter-spacing:3px;color:#f6ecd4;display:block;line-height:1.15}
+    header .brand small{color:#d5a84d;letter-spacing:2px;display:block;font-weight:700;font-size:9px;margin:4px 0 0;white-space:nowrap}
+    .homehero{background:#062332}
+    .homehero .eyebrow{color:#d5a84d}
+    .homehero .primary{background:#087e64;border-color:#0b9978}
+    .homehero .primary:hover:not(:disabled){background:#06664f}
+    .orb-start{min-height:50vh;display:grid;place-content:center;text-align:center;gap:12px;color:#315f4d}
+    .orb-start img{width:88px;height:88px;justify-self:center;border-radius:15px}
+    .orb-start strong{font-size:20px;color:#163d42;letter-spacing:3px}
+    @media(max-width:700px){header .brand .brand-icon{width:40px;height:40px}header .brand .brand-wordmark{font-size:22px}header .brand small{font-size:8px}}
+  </style>
+</head>
+<body>
+  <header><button class="brand" onclick="go('Home')" aria-label="Orbis home"><img class="brand-icon" src="orbis-icon.png" alt=""><span class="brand-wordmark">ORBIS<small>WORLD STRATEGY</small></span></button><nav id="nav" aria-label="Main navigation"></nav><div id="points"></div></header>
+  <main id="app"><div class="orb-start"><img src="orbis-icon.png" alt=""><strong>ORBIS</strong><span>Learn the world. Shape the world.</span><span>Loading game…</span><noscript>Enable JavaScript to play Orbis.</noscript></div></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="countries.js"></script><script src="geodata.js"></script><script src="regions.js"></script><script src="cities.js"></script><script src="curriculum.js"></script><script src="creator.js"></script><script src="game.js"></script>
+</body>
+</html>
